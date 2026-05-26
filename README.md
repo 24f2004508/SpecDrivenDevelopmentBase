@@ -1,3 +1,29 @@
+# Spec Driven Development Workshop
+
+## 🏠 Home Page
+This repository demonstrates two approaches to building APIs with FastAPI:
+- **Vibe Coding** → code-first, intuitive development directly in `main.py`.
+- **Spec-Driven Development (SDD)** → spec-first, contract-driven development using OpenAPI YAML files.
+
+The goal is to show how the same feature can be implemented in both styles.
+
+---
+
+## 🎵 Vibe Coding
+In the **`vibe_coded_submission`** branch:
+- The `/greet` endpoint was added directly in `app/main.py`.
+- Example:
+  ```python
+  @app.get("/greet")
+  def greet(name: str = "World"):
+      return {"message": f"Hello, {name}!"}
+
+- The greet function is implemented via vibe coding
+
+- Farewell function is implemented via Spec Driven Development
+
+
+
 # Reports API
 
 A small FastAPI service that exposes a paginated `/reports` endpoint backed by a deterministic in-memory dataset.
